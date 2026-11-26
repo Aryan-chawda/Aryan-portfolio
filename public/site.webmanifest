@@ -1,0 +1,16 @@
+{
+  "name": "Aryan Singh - Personal Portfolio",
+  "short_name": "Aryan Singh",
+  "description": "BSc Biotechnology Student | AI & Web Development Portfolio",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#030614",
+  "theme_color": "#030614",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="cosmic-grad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <radialGradient id="bg-grad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0d1330" />
+      <stop offset="100%" stop-color="#030614" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Outer rounded badge -->
+  <rect width="64" height="64" rx="16" fill="url(#bg-grad)" stroke="url(#cosmic-grad)" stroke-width="2" />
+  
+  <!-- Stylized Biotech DNA helix / Cosmic Node -->
+  <path d="M22 18 C30 24, 34 28, 42 34 C34 40, 30 44, 22 50" stroke="#22d3ee" stroke-width="3" stroke-linecap="round" fill="none" />
+  <path d="M42 18 C34 24, 30 28, 22 34 C30 40, 34 44, 42 50" stroke="#c084fc" stroke-width="3" stroke-linecap="round" fill="none" />
+  
+  <!-- Base pair connecting rungs -->
+  <line x1="25" y1="21" x2="39" y2="21" stroke="#818cf8" stroke-width="2" stroke-linecap="round" opacity="0.8" />
+  <line x1="28" y1="27" x2="36" y2="27" stroke="#818cf8" stroke-width="2" stroke-linecap="round" opacity="0.8" />
+  <line x1="28" y1="41" x2="36" y2="41" stroke="#818cf8" stroke-width="2" stroke-linecap="round" opacity="0.8" />
+  <line x1="25" y1="47" x2="39" y2="47" stroke="#818cf8" stroke-width="2" stroke-linecap="round" opacity="0.8" />
+
+  <!-- Center energy spark -->
+  <circle cx="32" cy="34" r="3.5" fill="#38bdf8" />
+  <circle cx="32" cy="34" r="6" stroke="#22d3ee" stroke-width="1" opacity="0.5" />
+</svg>
